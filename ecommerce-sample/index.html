@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura | Premium General Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="logo">AURA.</span>
+        </div>
+        <div class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#shop">Shop</a>
+        </div>
+        <div class="nav-actions">
+            <button class="icon-btn search-btn" aria-label="Search"><i class="ri-search-line"></i></button>
+            <button class="icon-btn cart-btn" id="cart-toggle" aria-label="Cart">
+                <i class="ri-shopping-cart-2-line"></i>
+                <span class="cart-badge" id="cart-count">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Elevate Your Lifestyle</h1>
+            <p class="hero-subtitle">Discover our curated collection of premium essentials designed to inspire and bring joy to your everyday moments.</p>
+            <a href="#shop" class="btn btn-primary">Explore Collection</a>
+        </div>
+        <div class="hero-bg">
+            <div class="blob shape-1"></div>
+            <div class="blob shape-2"></div>
+        </div>
+    </header>
+
+    <!-- Products Section -->
+    <main class="shop-section" id="shop">
+        <div class="section-header">
+            <h2 class="section-title">Latest Arrivals</h2>
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="electronics">Tech</button>
+                <button class="filter-btn" data-filter="fashion">Fashion</button>
+                <button class="filter-btn" data-filter="home">Home</button>
+            </div>
+        </div>
+        <div class="products-grid" id="products-container">
+            <div class="loader"></div>
+        </div>
+    </main>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cart-overlay">
+        <div class="cart-drawer" id="cart-drawer">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+                <button class="close-cart" id="close-cart"><i class="ri-close-line"></i></button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <div class="empty-cart">Your cart is empty.</div>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total</span>
+                    <span id="cart-total-price">$0.00</span>
+                </div>
+                <button class="btn btn-primary btn-checkout" style="width: 100%;">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>AURA.</h3>
+                <p>Curated essentials for modern life.</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aura Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
